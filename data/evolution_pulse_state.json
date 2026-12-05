@@ -1,7 +1,7 @@
 {
-  "current_pressure": 0.027142437326678374,
-  "velocity": -0.018131014660914775,
-  "acceleration": -0.03626202932182955,
+  "current_pressure": 0.0358200589224247,
+  "velocity": -0.043761838114846525,
+  "acceleration": -0.08752367622969305,
   "pulse_state": "Contraction Phase",
-  "timestamp": "2026-12-04 06:40:31.940160"
+  "timestamp": "2026-12-05 14:59:19.042507"
 }
