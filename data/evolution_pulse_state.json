@@ -1,7 +1,7 @@
 {
-  "current_pressure": 0.04551689939165386,
-  "velocity": 0.01188645099387128,
-  "acceleration": 0.02377290198774256,
+  "current_pressure": 0.046231006811080284,
+  "velocity": 0.014269915831029814,
+  "acceleration": 0.028539831662059627,
   "pulse_state": "Accelerating Expansion",
-  "timestamp": "2026-12-24 13:01:26.940906"
+  "timestamp": "2026-12-25 12:54:41.372507"
 }
